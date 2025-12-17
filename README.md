@@ -234,7 +234,7 @@ Before running this project, make sure you have:
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/kazakhstan-tourism-app.git
+git clone (https://github.com/ph1lomelaa/tourism_app.git)
 cd kazakhstan-tourism-app
 ```
 
@@ -366,5 +366,5 @@ This project was created for educational purposes as part of my Capstone Project
 
 **Muslima** - 230103269@sdu.edu.kz
 
-Project Link: https://github.com/yourusername/kazakhstan-tourism-app
+Project Link: (https://github.com/ph1lomelaa/tourism_app.git)
 
