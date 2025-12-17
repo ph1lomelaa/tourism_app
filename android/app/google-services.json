@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1884986260",
+    "project_id": "mobile-app-e87cc",
+    "storage_bucket": "mobile-app-e87cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1884986260:android:eaf770ffe459d298df4d81",
+        "android_client_info": {
+          "package_name": "com.example.tourism_booking_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM5qh--YazK0TZtNDphl207gYbjYRUWxE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
